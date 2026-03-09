@@ -1,8 +1,8 @@
-site_name: VSSS
+site_name: SSL
 
-repo_url: https://github.com/team-titans-unb/p_vsss
-repo_name: repo-vsss
-site_description: "Documentação do VSSS"
+repo_url: https://github.com/team-titans-unb/p_ssl
+repo_name: repo-ssl
+site_description: "Documentação do ssl"
 
 nav:
   - Home: index.md
